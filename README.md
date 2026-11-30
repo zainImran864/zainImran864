@@ -213,11 +213,11 @@
 <h2 align="center">💡 Weekly Engineering &amp; DevSecOps Insight</h2>
 
 <!-- WEEKLY-INSIGHT:START -->
-> **🛡️ Continuous Threat Exposure Management (CTEM)**
+> **⚡ System Architecture & Simplicity**
 > 
-> *"Security is not a static checkbox; it is a continuous posture. Continuous exposure management and automated surface discovery beat point-in-time compliance audits every single time."*
+> *"Simplicity is prerequisite for reliability. Complex systems fail in complex and unexpected ways. Keep the critical path transparent."*
 > 
-> — **Cybersecurity & CTEM Engineering Axiom**
+> — **Edsger W. Dijkstra**
 <!-- WEEKLY-INSIGHT:END -->
 
 ---
